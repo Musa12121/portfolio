@@ -1,19 +1,35 @@
+import Navbar from "./components/Navbar";
+
 function App() {
   return (
-    <main className="min-h-screen p-16">
-      <h1 className="text-4xl font-bold">
-        Hi, I'm Musa.
-      </h1>
+    <>
+      <Navbar />
 
-      <h2 className="text-8xl font-bold font-mono text-primary">
-        Frontend
-      </h2>
+      <main className="w-full">
+        <section className="px-16 py-24">
+          <p className="mb-4 text-2xl font-semibold">Hi, I’m Musa.</p>
 
-      <p className="text-muted text-xl">
-        Frontend Developer
-      </p>
-    </main>
-  )
+          <h1 className="font-mono text-[88px] leading-none font-extrabold tracking-tight">
+            <span className="text-primary">Frontend</span>
+            <br />
+            Developer.
+          </h1>
+
+          <p className="mt-6 w-136 text-xl leading-relaxed text-muted">
+            I build interfaces with HTML, CSS, JavaScript, React and Tailwind
+            CSS. I also know the basics of Express and Prisma.
+          </p>
+
+          <a
+            href="#work"
+            className="mt-8 inline-block rounded-xl bg-primary px-6 py-3 font-semibold text-background"
+          >
+            View work ↓
+          </a>
+        </section>
+      </main>
+    </>
+  );
 }
 
-export default App
+export default App;
