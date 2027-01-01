@@ -1,4 +1,6 @@
 import Navbar from "./components/Navbar";
+import fabricVideo from "./assets/wireframe-fabric.mp4";
+import fabricImage from "./assets/wireframe-fabric.webp";
 
 function App() {
   return (
@@ -6,11 +8,33 @@ function App() {
       <Navbar />
 
       <main className="w-full">
-        <section className="px-16 py-24">
+        <section className="relative overflow-hidden px-16 py-24">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute top-5 right-10 -z-10 h-130 w-4xl"
+          >
+            <img
+              src={fabricImage}
+              alt=""
+              className="h-full w-full object-cover"
+            />
+
+            <video
+              src={fabricVideo}
+              poster={fabricImage}
+              className="absolute inset-0 h-full w-full object-cover motion-reduce:hidden"
+              autoPlay
+              muted
+              loop
+              playsInline
+            />
+          </div>
           <p className="mb-4 text-2xl font-semibold">Hi, I’m Musa.</p>
 
           <h1 className="font-mono text-[88px] leading-none font-extrabold tracking-tight">
-            <span className="text-primary">Frontend</span>
+            <span className="hero-typing relative inline-block tracking-normal text-primary">
+              <span className="inline-block">Frontend</span>
+            </span>{" "}
             <br />
             Developer.
           </h1>

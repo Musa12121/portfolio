@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme {
-    --color-background: #030508;
+    --color-background: #04060a;
     --color-primary: #82f9d4;
     --color-muted: #a9b0b8;
     --color-border: #404448;
@@ -12,4 +12,43 @@
 
 body {
     @apply bg-background text-white font-sans;
+}
+
+.hero-typing span {
+    animation: reveal-frontend 1.2s steps(8, end) 150ms both;
+}
+
+.hero-typing::after {
+    content: "";
+    position: absolute;
+    top: 11px;
+    left: 0px;
+    width: 4px;
+    height: 67px;
+    background: currentColor;
+    animation:
+        move-caret 1.2s steps(8, end) 150ms both,
+        hide-caret 150ms ease-out 1.65s forwards;
+}
+
+@keyframes reveal-frontend {
+    from {
+        clip-path: rect(0px 0px 88px 0px);
+    }
+
+    to {
+        clip-path: rect(0px 423px 88px 0px);
+    }
+}
+
+@keyframes move-caret {
+    to {
+        transform: translateX(423px);
+    }
+}
+
+@keyframes hide-caret {
+    to {
+        opacity: 0;
+    }
 }
