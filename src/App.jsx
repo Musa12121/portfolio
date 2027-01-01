@@ -1,6 +1,7 @@
 import Navbar from "./components/Navbar";
 import fabricVideo from "./assets/wireframe-fabric.mp4";
 import fabricImage from "./assets/wireframe-fabric.webp";
+import Projects from "./components/Projects";
 
 function App() {
   return (
@@ -51,6 +52,7 @@ function App() {
             View work ↓
           </a>
         </section>
+        <Projects/>
       </main>
     </>
   );
